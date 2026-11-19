@@ -28,6 +28,8 @@ export const SITE = {
     closes: "18:00",
   },
   mapsUrl: "https://maps.app.goo.gl/mT7yTxvdR9j9nouZA",
+  /** Canonical Google Business Profile URL (CID from the Maps embed below). Use this in schema sameAs. */
+  gbpUrl: "https://maps.google.com/?cid=11486710616750917906",
   mapEmbedUrl:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.2018139111156!2d-96.57809642434148!3d32.67468037370647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864eb1a99f94a2e1%3A0x9f68fe725d258912!2sCorrea%20General%20Contractors!5e1!3m2!1sen!2sus!4v1787585921309!5m2!1sen!2sus",
   logo: "/black.png",

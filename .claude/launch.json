@@ -6,6 +6,12 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["next", "start", "-p", "3100"],
       "port": 3100
+    },
+    {
+      "name": "video-maker",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["marketing/video-maker/server.mjs"],
+      "port": 3200
     }
   ]
 }

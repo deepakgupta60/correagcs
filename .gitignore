@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# rendered marketing videos and test stills (large binaries)
+/marketing/videos/*.mp4
+/marketing/videos/preview-*.jpg

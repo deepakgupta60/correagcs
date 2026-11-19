@@ -117,7 +117,7 @@ export function organizationSchema() {
       name,
       containedInPlace: { "@type": "State", name: "Texas" },
     })),
-    sameAs: [...Object.values(SITE.social), SITE.mapsUrl],
+    sameAs: [...Object.values(SITE.social), SITE.gbpUrl],
     ...(FOUNDER.name
       ? { founder: { "@type": "Person", "@id": `${SITE.url}/about-us#founder`, name: FOUNDER.name, jobTitle: FOUNDER.jobTitle } }
       : {}),

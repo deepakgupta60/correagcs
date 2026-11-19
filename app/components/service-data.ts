@@ -31,7 +31,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Full-service general contracting in Dallas for commercial and residential projects: permits, subcontractor management, scheduling, budget control, and closeout.",
     shortDescription:
       "End-to-end construction management, from permits and procurement to subcontractor coordination, quality control, and closeout.",
-    heroImage: "/images/services/general-contracting.webp",
+    heroImage: "/projects/westhouse/6.jpeg",
     answer:
       "A general contractor in Dallas manages your entire construction project: pricing the work, pulling permits, hiring and scheduling subcontractors, buying materials, running the jobsite safely, passing inspections, and handing over a finished building. Correa General Contractors provides this for commercial and residential projects across Dallas–Fort Worth.",
     intro: [
@@ -78,12 +78,14 @@ export const serviceDetails: ServiceDetail[] = [
       "Commercial general contractor in Dallas for tenant improvements, office and retail build-outs, renovations, and ground-up commercial construction across DFW.",
     shortDescription:
       "Tenant improvements, office and retail build-outs, and ground-up commercial construction delivered on schedule.",
-    heroImage: "/images/services/general-contracting.webp",
+    heroImage: "/projects/odessa/1.jpg",
     answer:
       "Correa General Contractors is a commercial contractor in Dallas that builds tenant improvements (TI), office and retail finish-outs, restaurant spaces, and ground-up commercial buildings. We manage permits, MEP coordination, and phased schedules so your business can open or reopen on time.",
     intro: [
       "Commercial projects live and die by the schedule: a late opening means lost rent and lost revenue. Our team plans commercial work around your move-in or opening date, identifying long-lead equipment, permit requirements, and landlord approvals up front.",
       "We work with business owners, landlords, property managers, developers, and design teams on projects ranging from a single-suite finish-out to multi-phase construction in occupied buildings.",
+      "Our commercial-scale work includes multifamily communities such as Westhouse Apartments in Keller and The Cove at Odessa, where permits, inspections, and dozens of trades had to be coordinated on a fixed schedule, the same discipline we bring to every office, retail, and restaurant build-out.",
+      "We build commercial projects across Dallas–Fort Worth, including Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, Denton, and McKinney. Each city has its own permit office and inspection process, and we plan for those differences from day one.",
     ],
     included: [
       { title: "Tenant improvements (TI)", text: "Finish-outs for office, medical, retail, and restaurant tenants, including demising walls, ceilings, MEP, and finishes." },
@@ -111,6 +113,9 @@ export const serviceDetails: ServiceDetail[] = [
       { question: "How long does a commercial build-out take in Dallas?", answer: "It depends on the size of the space, the complexity of mechanical and electrical work, permit review times, and lead times on equipment. Smaller office finish-outs move faster than restaurants or medical spaces. We provide a project-specific schedule after reviewing your drawings." },
       { question: "Can you work while our business stays open?", answer: "Yes. We regularly phase commercial renovations, schedule noisy work after hours, and use dust and safety barriers so your staff and customers can keep using the building during construction." },
       { question: "Do you work with our architect?", answer: "Yes. We can build from your architect's construction documents, or provide design-build services where we bring the design team and builder together under one contract." },
+      { question: "How much does a commercial build-out cost in Dallas?", answer: "Cost depends on the size of the space, its current condition, the amount of MEP work, finish level, and schedule. Restaurants and medical spaces usually cost more than standard offices because of kitchen, plumbing, and mechanical requirements. We provide a line-item estimate after reviewing your drawings or walking the space, and we can help you compare it against your landlord's TI allowance." },
+      { question: "Do I need a permit for a tenant finish-out in Dallas?", answer: "In most cases, yes. Finish-outs that change walls, exits, or electrical, plumbing, or mechanical systems generally require a building permit from the City of Dallas. We prepare the submittal, respond to plan-review comments, and schedule inspections as part of the project." },
+      { question: "What areas do you serve for commercial construction?", answer: "We build commercial projects throughout Dallas–Fort Worth, including Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, Denton, and McKinney." },
     ],
     relatedProjects: ["westhouse-apartment", "the-cove-at-odessa"],
     category: "market",
@@ -120,17 +125,18 @@ export const serviceDetails: ServiceDetail[] = [
     title: "Residential Construction",
     h1: "Residential Construction & Custom Homes in Dallas–Fort Worth",
     serviceType: "Residential construction",
-    seoTitle: "Custom Home & Residential Builder in Dallas",
+    seoTitle: "Residential Builder in Dallas, TX",
     seoDescription:
       "Residential general contractor in Dallas–Fort Worth for custom homes, duplexes, multifamily, additions, and whole-home remodels with transparent pricing.",
     shortDescription:
       "Custom homes, duplexes, multifamily communities, additions, and whole-home remodels across Dallas–Fort Worth.",
-    heroImage: "/projects/redoak/red-oak.webp",
+    heroImage: "/projects/redoak/6.webp",
     answer:
       "Correa General Contractors builds custom homes, duplexes, multifamily communities, home additions, and whole-home remodels across Dallas–Fort Worth. We manage design coordination, permits, trades, and inspections, with a dedicated project manager and weekly updates from groundbreaking to move-in.",
     intro: [
       "Building or remodeling a home is one of the largest investments you will make. Our residential process is built around clear pricing, realistic schedules, and frequent communication, so you always know what is happening on site and what decisions are coming next.",
       "Our residential portfolio ranges from contemporary duplexes such as the Red Oak Duplex to large multifamily communities like Westhouse Apartments in Keller and The Cove in Odessa.",
+      "We build homes and residential projects across Dallas–Fort Worth, including Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, Denton, and McKinney, as well as nearby communities such as Red Oak. Each city has its own permit office and inspection schedule, and we plan for those requirements before construction starts.",
     ],
     included: [
       { title: "Custom homes", text: "Ground-up homes built to your plans, lot, and finish selections." },
@@ -157,6 +163,9 @@ export const serviceDetails: ServiceDetail[] = [
       { question: "Do you build custom homes in Dallas?", answer: "Yes. Correa General Contractors builds custom homes and duplexes across Dallas–Fort Worth, either from your architect's plans or through our design-build process, and manages permits, trades, inspections, and final walkthrough." },
       { question: "Do you build multifamily projects?", answer: "Yes. Our portfolio includes multifamily communities such as Westhouse Apartments in Keller, TX and The Cove in Odessa, TX, as well as smaller duplex projects like the Red Oak Duplex." },
       { question: "How is residential pricing structured?", answer: "We provide a detailed estimate with defined allowances for finishes and a contingency strategy, then document any change orders in writing before the work is done, so there are no surprises at the end." },
+      { question: "How long does it take to build a home in Dallas–Fort Worth?", answer: "It depends on the size and complexity of the home, how quickly plans and selections are finalized, permit review times in your city, and weather. We give you a project-specific schedule with the estimate and update it every week during construction." },
+      { question: "Do home additions and remodels need a permit?", answer: "Most additions, structural changes, and electrical, plumbing, or HVAC work require a permit from your city's building department. We prepare the permit application, respond to plan-review comments, and schedule inspections as part of the project." },
+      { question: "What areas do you serve for residential construction?", answer: "We build across Dallas–Fort Worth, including Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, Denton, McKinney, and surrounding North Texas communities." },
     ],
     relatedProjects: ["red-oak-duplex", "westhouse-apartment", "the-cove-at-odessa"],
     category: "market",
@@ -309,7 +318,7 @@ export const serviceDetails: ServiceDetail[] = [
       "Construction project consultation in Dallas: feasibility studies, budget and schedule reviews, contractor strategy, and risk mitigation from experienced builders.",
     shortDescription:
       "Expert guidance on feasibility, budgets, schedules, contractor strategy, and risk before you commit.",
-    heroImage: "/images/services/project-consultation.webp",
+    heroImage: "/images/services/general-contracting.webp",
     answer:
       "Construction project consultation gives owners an experienced builder's opinion before they commit money: is the project feasible, is the budget realistic, is the schedule achievable, and what are the risks? Correa General Contractors offers project consultation in Dallas for commercial and residential owners, investors, and developers.",
     intro: [

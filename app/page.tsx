@@ -67,19 +67,19 @@ export default function Home() {
     { label: "Projects Completed", value: SITE.stats.projects },
     { label: "Years Experience", value: SITE.stats.years },
     { label: "Core Trades", value: SITE.stats.trades },
-    { label: "Rating on Google", value: "5.0★" },
+    { label: "Rating on Google", value: "5.0★", href: SITE.gbpUrl },
   ];
 
   const projectTypeCards = [
-    { title: "Commercial Build-Outs", image: "/images/services/general-contracting.webp", href: "/services/commercial", alt: "Commercial construction and tenant improvement in Dallas" },
+    { title: "Commercial Build-Outs", image: "/projects/odessa/3.jpg", href: "/services/commercial", alt: "Covered entry and leasing building at The Cove at Odessa, built by Correa General Contractors" },
     { title: "Multifamily", image: "/projects/westhouse/1.jpeg", href: "/projects/westhouse-apartment", alt: "Westhouse Apartments multifamily community in Keller, TX" },
-    { title: "Residential Builds", image: "/projects/redoak/red-oak.webp", href: "/services/residential", alt: "Red Oak Duplex residential construction in Red Oak, TX" },
-    { title: "Renovations", image: "/images/services/renovation-remodeling.webp", href: "/services/renovation-remodeling", alt: "Interior renovation and remodeling project in Dallas" },
+    { title: "Residential Builds", image: "/projects/redoak/5.webp", href: "/services/residential", alt: "Residential duplex construction in Red Oak, TX" },
+    { title: "Renovations", image: "/images/services/project-consultation.webp", href: "/services/renovation-remodeling", alt: "Renovated open-plan living space" },
   ];
 
   const featuredProjects = projectsData.map((project) => ({
     title: project.title,
-    image: project.heroImage,
+    image: project.cardImage ?? project.heroImage,
     href: `/projects/${project.slug}`,
     location: project.location,
     category: project.category,

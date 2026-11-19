@@ -145,7 +145,7 @@ export function AnswerBox({ title = "Quick answer", children }: { title?: string
   return (
     <section className="px-6 pt-12 md:px-10 lg:px-14">
       <div className="grid gap-3 rounded-2xl border-l-4 border-[#C2A57A] bg-[#f7f3ed] p-6 text-base leading-8 text-[#1F2A30] md:p-8 md:text-lg lg:grid-cols-12 lg:gap-8">
-        <p className="text-xs font-semibold tracking-[0.24em] text-[#9a7f55] lg:col-span-3 lg:pt-2">{title.toUpperCase()}</p>
+        <p className="text-xs font-semibold tracking-[0.24em] text-[#86663A] lg:col-span-3 lg:pt-2">{title.toUpperCase()}</p>
         <div className="lg:col-span-9">{children}</div>
       </div>
     </section>
@@ -210,7 +210,7 @@ export function ProcessSteps({ steps }: { steps: { title: string; text: string }
     <ol className={`grid gap-4 ${gridCols(steps.length)}`}>
       {steps.map((step, index) => (
         <li key={step.title} className="reveal-up rounded-2xl border border-[#dae4ef] bg-white p-5">
-          <p className="text-xs font-semibold tracking-[0.2em] text-[#C2A57A]">STEP {index + 1}</p>
+          <p className="text-xs font-semibold tracking-[0.2em] text-[#86663A]">STEP {index + 1}</p>
           <h3 className="mt-2 text-lg font-semibold text-[#1F2A30]">{step.title}</h3>
           <p className="mt-2 text-sm leading-6 text-[#64748B]">{step.text}</p>
         </li>
@@ -227,7 +227,7 @@ export function FaqSection({ faqs, title = "Frequently Asked Questions" }: { faq
       <div className="grid w-full gap-8 px-6 md:px-10 lg:grid-cols-12 lg:gap-12 lg:px-14">
         <div className="lg:col-span-4">
           <h2 className="text-3xl font-semibold leading-tight text-[#1F2A30] md:text-4xl">{title}</h2>
-          <p className="mt-4 text-[#64748B]">
+          <p className="mt-4 text-[#475569]">
             Have another question? Call{" "}
             <a href={SITE.phoneHref} className="font-semibold text-[#1F2A30] underline hover:text-[#C2A57A]">
               {SITE.phone}
@@ -240,7 +240,7 @@ export function FaqSection({ faqs, title = "Frequently Asked Questions" }: { faq
             <details key={faq.question} className="group rounded-2xl border border-[#dbe3ee] bg-white p-5 open:shadow-[0_10px_24px_rgba(10,30,40,0.06)]">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-[#1F2A30]">
                 <h3>{faq.question}</h3>
-                <span aria-hidden="true" className="text-2xl text-[#C2A57A] transition group-open:rotate-45">+</span>
+                <span aria-hidden="true" className="text-2xl text-[#86663A] transition group-open:rotate-45">+</span>
               </summary>
               <p className="mt-3 leading-8 text-[#475569]">{faq.answer}</p>
             </details>
