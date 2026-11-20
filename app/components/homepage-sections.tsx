@@ -189,7 +189,7 @@ export function JoinOurTeamSection() {
           <PrimaryButton href="/join-our-team">See Open Roles</PrimaryButton>
         </div>
         <div className="relative h-72 overflow-hidden rounded-2xl md:h-96">
-          <Image src="/projects/redoak/1.jpg" alt="Correa General Contractors residential jobsite under construction in Red Oak, TX" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+          <Image src="https://images.unsplash.com/photo-1742112125567-3e8967bad60f?auto=format&fit=crop&w=1600&q=80" alt="Two construction team members in hard hats and safety vests reviewing plans on a jobsite" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
         </div>
       </div>
     </SectionContainer>

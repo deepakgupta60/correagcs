@@ -42,7 +42,7 @@ export const SITE = {
   },
   stats: {
     years: "15+",
-    projects: "200+",
+    projects: "100+",
     trades: "20+",
   },
   serviceAreas: [
