@@ -5,6 +5,8 @@ export type ProjectItem = {
   description: string[];
   highlights: string[];
   heroImage: string;
+  /** Optional alternate image for cards, so a card does not repeat the page hero. */
+  cardImage?: string;
   gallery: string[];
   video: string;
   location: string;
@@ -29,6 +31,7 @@ export const projectsData: ProjectItem[] = [
       "Keller, TX (Dallas–Fort Worth)",
     ],
     heroImage: "/projects/westhouse/4.jpeg",
+    cardImage: "/projects/westhouse/3.jpeg",
     gallery: [
       "/projects/westhouse/1.jpeg",
       "/projects/westhouse/2.jpeg",
@@ -94,7 +97,7 @@ export const projectsData: ProjectItem[] = [
     gallery: [
       "/projects/redoak/1.jpg",
       "/projects/redoak/2.webp",
-      "/projects/redoak/4.webp",
+      "/projects/redoak/3.webp",
       "/projects/redoak/5.webp",
       "/projects/redoak/6.webp",
       "/projects/redoak/7.webp",

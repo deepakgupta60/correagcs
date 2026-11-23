@@ -1,0 +1,52 @@
+# AWS Amplify custom headers.
+# Files in /public are served by Amplify directly, so the headers() rules in
+# next.config.ts do not reach them (they were coming back as max-age=5).
+customHeaders:
+  - pattern: '**/*.jpg'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.jpeg'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.png'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.webp'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.avif'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.gif'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.svg'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.ico'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.mp4'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.webm'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.woff'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=31536000, immutable'
+  - pattern: '**/*.woff2'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=31536000, immutable'

@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    // Keep optimized images cached for 30 days (Next 16 default is 4 hours).
+    minimumCacheTTL: 2592000,
     remotePatterns: [
       {
         protocol: "https",

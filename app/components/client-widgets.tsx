@@ -36,7 +36,7 @@ export function FeaturedProjectsScroller({ projects }: { projects: Project[] }) 
               <Image src={project.image} alt={`${project.title} – ${project.category} project in ${project.location}`} fill className="object-cover transition duration-500 group-hover:scale-110" data-zoom-target sizes="(max-width: 768px) 100vw, 33vw" />
             </div>
             <div className="p-5">
-              <p className="text-xs font-semibold tracking-[0.2em] text-[#C2A57A]">{project.category.toUpperCase()} · {project.location}</p>
+              <p className="text-xs font-semibold tracking-[0.2em] text-[#86663A]">{project.category.toUpperCase()} · {project.location}</p>
               <h3 className="mt-1 text-xl font-semibold text-[#1F2A30]">{project.title}</h3>
               <Link href={project.href} className="mt-2 inline-flex text-sm font-semibold text-[#1F2A30] transition hover:text-[#C2A57A]">
                 View project →

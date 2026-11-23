@@ -17,7 +17,7 @@ export function FloatingActions() {
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   return (
-    <div className="fixed bottom-6 right-4 z-[70] flex flex-col gap-3">
+    <div className="fixed bottom-6 right-5 z-[70] flex flex-col gap-4 md:bottom-8 md:right-8">
       <a
         href="tel:+14698540207"
         aria-label="Call now"

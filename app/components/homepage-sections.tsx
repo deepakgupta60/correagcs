@@ -8,13 +8,13 @@ import { servicesQuickLinks } from "../lib/nav";
 
 export { SiteHeader } from "./site-header";
 
-type Stat = { label: string; value: string };
+type Stat = { label: string; value: string; href?: string };
 type ImageCardData = { title: string; image: string; href: string; alt: string };
 type Service = { title: string; description: string; image: string; href: string };
 type Project = { title: string; image: string; href: string; location: string; category: string };
 type BlogPost = { title: string; excerpt: string; image: string; imageAlt: string; href: string };
 
-const sectionContainerClass = "w-full px-6 py-20 md:px-10 lg:px-14";
+const sectionContainerClass = "w-full px-6 py-14 md:px-10 md:py-20 lg:px-14";
 
 function SectionContainer({
   children,
@@ -46,7 +46,7 @@ function PrimaryButton({ children, href }: { children: React.ReactNode; href: st
 export function HeroSection() {
   return (
     <section id="home" className="relative flex min-h-[90vh] items-center overflow-hidden bg-[#11181d]">
-      <HeroVideo src="/projects.mp4" poster="/projects/westhouse/4.jpeg" />
+      <HeroVideo src="/projects-hero.mp4" poster="/projects/westhouse/4.jpeg" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#11181d]/90 via-[#1f2a30]/75 to-[#1f2a30]/50" />
       <div className="relative z-10 w-full px-6 pt-32 md:px-10 md:pt-28 lg:px-14">
         <div className="max-w-3xl space-y-6">
@@ -82,9 +82,18 @@ export function StatsSection({ stats }: { stats: Stat[] }) {
     <section className="bg-[#C2A57A]" aria-label="Company statistics">
       <div className="grid w-full grid-cols-2 px-6 py-6 md:grid-cols-4 md:px-10 lg:px-6">
         {stats.map((stat) => (
-          <div key={stat.label} className="reveal-up border-r border-white/30 p-4 text-center last:border-r-0 md:p-6">
-            <p className="text-4xl font-bold text-white">{stat.value}</p>
-            <p className="mt-2 text-sm font-medium text-white">{stat.label}</p>
+          <div key={stat.label} className="reveal-up border-r border-[#1F2A30]/15 p-4 text-center last:border-r-0 md:p-6">
+            {stat.href ? (
+              <a href={stat.href} target="_blank" rel="noopener noreferrer" className="block hover:opacity-90">
+                <p className="text-4xl font-bold text-[#1F2A30]">{stat.value}</p>
+                <p className="mt-2 text-sm font-medium text-[#1F2A30] underline decoration-[#1F2A30]/40 underline-offset-4">{stat.label}</p>
+              </a>
+            ) : (
+              <>
+                <p className="text-4xl font-bold text-[#1F2A30]">{stat.value}</p>
+                <p className="mt-2 text-sm font-medium text-[#1F2A30]">{stat.label}</p>
+              </>
+            )}
           </div>
         ))}
       </div>
@@ -98,7 +107,7 @@ export function AboutSection() {
     <SectionContainer id="about">
       <div className="reveal-up grid gap-8 rounded-3xl border border-[#dbe3ee] bg-white p-8 shadow-[0_14px_38px_rgba(16,35,55,0.08)] md:grid-cols-12 md:p-12">
         <div className="space-y-4 md:col-span-7">
-          <p className="text-sm font-semibold tracking-[0.28em] text-[#C2A57A]">ABOUT CORREA</p>
+          <p className="text-sm font-semibold tracking-[0.28em] text-[#86663A]">ABOUT CORREA</p>
           <h2 className="text-3xl leading-tight text-[#1F2A30] md:text-5xl">
             A Dallas general contractor for commercial and residential construction
           </h2>
@@ -141,10 +150,10 @@ export function AboutSection() {
 function ZoomImageCard({ card }: { card: ImageCardData }) {
   return (
     <Link href={card.href} className="group gsap-zoom-card reveal-up relative block overflow-hidden rounded-2xl shadow-[0_10px_24px_rgba(10,30,40,0.12)]">
-      <div className="relative h-72">
-        <Image src={card.image} alt={card.alt} fill className="object-cover transition duration-500 group-hover:scale-110" data-zoom-target sizes="(max-width: 768px) 100vw, 25vw" />
+      <div className="relative h-44 sm:h-72">
+        <Image src={card.image} alt={card.alt} fill className="object-cover transition duration-500 group-hover:scale-110" data-zoom-target sizes="(max-width: 1024px) 50vw, 25vw" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#11181d]/80 via-[#11181d]/20 to-transparent" />
-        <h3 className="absolute bottom-4 left-4 text-xl font-semibold text-white">{card.title} →</h3>
+        <h3 className="absolute bottom-3 left-3 right-3 text-base font-semibold text-white sm:bottom-4 sm:left-4 sm:text-xl">{card.title} →</h3>
       </div>
     </Link>
   );
@@ -154,10 +163,10 @@ export function ProjectTypeFocusSection({ cards }: { cards: ImageCardData[] }) {
   return (
     <SectionContainer>
       <div className="mb-10">
-        <p className="text-sm font-semibold tracking-[0.28em] text-[#C2A57A]">WHAT WE BUILD</p>
+        <p className="text-sm font-semibold tracking-[0.28em] text-[#86663A]">WHAT WE BUILD</p>
         <h2 className="mt-3 text-3xl text-[#1F2A30] md:text-5xl">Project Types We Build in DFW</h2>
       </div>
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-4 md:gap-6 lg:grid-cols-4">
         {cards.map((card) => (
           <ZoomImageCard key={card.title} card={card} />
         ))}
@@ -180,7 +189,7 @@ export function JoinOurTeamSection() {
           <PrimaryButton href="/join-our-team">See Open Roles</PrimaryButton>
         </div>
         <div className="relative h-72 overflow-hidden rounded-2xl md:h-96">
-          <Image src="/projects/odessa/3.jpg" alt="Correa General Contractors multifamily jobsite in Texas" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+          <Image src="https://images.unsplash.com/photo-1742112125567-3e8967bad60f?auto=format&fit=crop&w=1600&q=80" alt="Two construction team members in hard hats and safety vests reviewing plans on a jobsite" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
         </div>
       </div>
     </SectionContainer>
@@ -201,13 +210,13 @@ export function FeaturedProjectsSection({ projects }: { projects: Project[] }) {
 export function ServicesSection({ services }: { services: Service[] }) {
   return (
     <SectionContainer id="services">
-      <p className="text-sm font-semibold tracking-[0.28em] text-[#C2A57A]">OUR SERVICES</p>
+      <p className="text-sm font-semibold tracking-[0.28em] text-[#86663A]">OUR SERVICES</p>
       <h2 className="reveal-up mb-10 mt-3 text-3xl text-[#1F2A30] md:text-5xl">Construction Services in Dallas</h2>
       <div className="flex flex-wrap justify-center gap-6">
         {services.map((service) => (
           <article key={service.title} className="gsap-zoom-card reveal-up w-full overflow-hidden md:w-[calc(50%-12px)] xl:w-[calc(25%-18px)] rounded-2xl border border-[#dbe3ee] bg-white shadow-[0_12px_26px_rgba(10,30,40,0.09)]">
-            <div className="relative h-44">
-              <Image src={service.image} alt={`${service.title} by Correa General Contractors in Dallas`} fill className="object-cover" data-zoom-target sizes="(max-width: 1024px) 100vw, 33vw" />
+            <div className="relative hidden h-44 sm:block">
+              <Image src={service.image} alt={`${service.title} by Correa General Contractors in Dallas`} fill className="object-cover" data-zoom-target sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw" />
             </div>
             <div className="space-y-3 p-5">
               <h3 className="text-xl font-semibold text-[#1F2A30]">{service.title}</h3>
@@ -234,13 +243,13 @@ export function ProcessSection() {
   return (
     <SectionContainer className="bg-[#eef3f8]">
       <div className="mb-8 reveal-up">
-        <p className="text-sm font-semibold tracking-[0.28em] text-[#C2A57A]">OUR PROCESS</p>
+        <p className="text-sm font-semibold tracking-[0.28em] text-[#86663A]">OUR PROCESS</p>
         <h2 className="mt-3 text-3xl text-[#1F2A30] md:text-5xl">How We Keep Every Build Stress-Free</h2>
       </div>
       <ol className="grid gap-5 md:grid-cols-2">
         {steps.map((step, index) => (
           <li key={step.title} className="reveal-up rounded-2xl border border-[#dae4ef] bg-white p-6">
-            <p className="text-sm font-semibold tracking-[0.2em] text-[#C2A57A]">STEP {index + 1}</p>
+            <p className="text-sm font-semibold tracking-[0.2em] text-[#86663A]">STEP {index + 1}</p>
             <h3 className="mt-2 text-2xl text-[#1F2A30]">{step.title}</h3>
             <p className="mt-3 leading-7 text-[#64748B]">{step.text}</p>
           </li>
@@ -262,7 +271,7 @@ export function WhyChooseUsSection() {
     <SectionContainer>
       <div className="grid gap-8 lg:grid-cols-2 lg:items-start">
         <div className="reveal-up">
-          <p className="text-sm font-semibold tracking-[0.28em] text-[#C2A57A]">WHY CORREA</p>
+          <p className="text-sm font-semibold tracking-[0.28em] text-[#86663A]">WHY CORREA</p>
           <h2 className="mt-3 text-3xl leading-tight text-[#1F2A30] md:text-5xl">
             Why Dallas Owners Choose Correa General Contractors
           </h2>
@@ -345,7 +354,7 @@ export function BlogSection({ posts }: { posts: BlogPost[] }) {
       <div className="grid gap-6 md:grid-cols-3">
         {posts.map((post) => (
           <article key={post.title} className="reveal-up overflow-hidden rounded-2xl border border-[#dbe3ee] bg-white shadow-[0_12px_26px_rgba(10,30,40,0.09)]">
-            <div className="relative h-52">
+            <div className="relative h-40 sm:h-52">
               <Image src={post.image} alt={post.imageAlt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
             </div>
             <div className="space-y-3 p-5">
@@ -399,7 +408,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-xl font-semibold">Services</h2>
+          <p className="text-xl font-semibold">Services</p>
           <ul className="mt-4 space-y-2 text-sm text-white/80">
             <li><Link href="/services/commercial" className="hover:text-[#C2A57A]">Commercial Construction</Link></li>
             <li><Link href="/services/residential" className="hover:text-[#C2A57A]">Residential Construction</Link></li>
@@ -412,7 +421,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-xl font-semibold">Company</h2>
+          <p className="text-xl font-semibold">Company</p>
           <ul className="mt-4 space-y-2 text-sm text-white/80">
             <li><Link href="/about-us" className="hover:text-[#C2A57A]">About Us</Link></li>
             <li><Link href="/projects" className="hover:text-[#C2A57A]">Projects</Link></li>
@@ -421,7 +430,7 @@ export function SiteFooter() {
             <li><Link href="/subcontractors" className="hover:text-[#C2A57A]">Subcontractor Registration</Link></li>
             <li><Link href="/build-with-us" className="hover:text-[#C2A57A]">Partnerships</Link></li>
           </ul>
-          <h2 className="mt-6 text-xl font-semibold">Service Areas</h2>
+          <p className="mt-6 text-xl font-semibold">Service Areas</p>
           <ul className="mt-4 space-y-2 text-sm text-white/80">
             {locationPages.map((city) => (
               <li key={city.path}>
@@ -432,7 +441,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h2 className="text-xl font-semibold">Contact</h2>
+          <p className="text-xl font-semibold">Contact</p>
           <address className="mt-4 space-y-2 text-sm not-italic text-white/80">
             <p className="font-semibold text-white">{SITE.name}</p>
             <p>

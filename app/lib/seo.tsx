@@ -33,7 +33,10 @@ export function pageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: path },
+    alternates: {
+      canonical: path,
+      types: { "application/rss+xml": [{ url: "/feed.xml", title: `${SITE.name} Blog` }] },
+    },
     openGraph: {
       title: fullTitle,
       description,
@@ -114,7 +117,7 @@ export function organizationSchema() {
       name,
       containedInPlace: { "@type": "State", name: "Texas" },
     })),
-    sameAs: [...Object.values(SITE.social), SITE.mapsUrl],
+    sameAs: [...Object.values(SITE.social), SITE.gbpUrl],
     ...(FOUNDER.name
       ? { founder: { "@type": "Person", "@id": `${SITE.url}/about-us#founder`, name: FOUNDER.name, jobTitle: FOUNDER.jobTitle } }
       : {}),

@@ -45,7 +45,9 @@ export default async function ServicePage({ params }: Props) {
   if (!service) notFound();
 
   const path = `/services/${service.slug}`;
-  const projects = projectsData.filter((project) => service.relatedProjects.includes(project.slug));
+  const projects = service.relatedProjects
+    .map((projectSlug) => projectsData.find((project) => project.slug === projectSlug))
+    .filter((project): project is (typeof projectsData)[number] => Boolean(project));
   const guides = blogPosts.filter((post) => post.relatedServices.includes(service.slug)).slice(0, 3);
   const otherServices = serviceDetails.filter((item) => item.slug !== service.slug);
 
@@ -71,6 +73,7 @@ export default async function ServicePage({ params }: Props) {
             { name: service.title, path },
           ]}
           image={service.heroImage}
+          imageAlt={`${service.title} by Correa General Contractors`}
         >
           <HeroCtas />
         </PageHero>
@@ -116,7 +119,7 @@ export default async function ServicePage({ params }: Props) {
                       <Image src={project.heroImage} alt={`${project.title}, ${project.location}`} fill className="object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 33vw" />
                     </div>
                     <div className="p-5">
-                      <p className="text-xs font-semibold tracking-[0.2em] text-[#C2A57A]">{project.category.toUpperCase()} · {project.location}</p>
+                      <p className="text-xs font-semibold tracking-[0.2em] text-[#86663A]">{project.category.toUpperCase()} · {project.location}</p>
                       <h3 className="mt-1 text-lg font-semibold text-[#1F2A30]">{project.title}</h3>
                     </div>
                   </Link>
