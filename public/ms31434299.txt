@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "correagcs.com",
+  "Id": "e32d70b2-d30d-4afa-b675-02debd5c52fd"
+}
