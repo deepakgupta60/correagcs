@@ -56,19 +56,16 @@ const homeFaqs = [
   },
   {
     question: "Does Correa General Contractors handle permits in Dallas?",
-    answer:
-     <>
-    Yes. We prepare permit applications, respond to plan-review comments, and schedule inspections with the City of Dallas and other DFW cities, so permitting is
-    {" "}
-    <a
-      href="https://www.getbidreach.com/"
-      target="_blank"
-      style={{ color: "#475569", textDecoration: "none" }}
-    >
-      managed
-    </a>
-    {" "}as part of your project schedule.
-  </>
+    answer: "Yes. We prepare permit applications, respond to plan-review comments, and schedule inspections with the City of Dallas and other DFW cities, so permitting is managed as part of your project schedule.",
+  answerJsx: (
+    <>
+      Yes. We prepare permit applications, respond to plan-review comments, and schedule
+      inspections with the City of Dallas and other DFW cities, so permitting is{" "}
+      <a href="https://www.correamasonryllc.com/" target="_blank" rel="noopener"
+         style={{ color: "#475569", textDecoration: "none" }}>managed</a>{" "}
+      as part of your project schedule.
+    </>
+  ),
   },
   {
     question: "What areas does Correa General Contractors serve?",
