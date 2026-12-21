@@ -1,4 +1,5 @@
 import { blogPosts } from "./components/blog-data";
+
 import {
   AboutSection,
   BlogSection,
@@ -15,10 +16,16 @@ import {
   StatsSection,
   WhyChooseUsSection,
 } from "./components/homepage-sections";
+
+
 import { AnswerBox, FaqSection } from "./components/inner-page-sections";
+
 import { projectsData } from "./components/project-data";
+
 import { serviceDetails } from "./components/service-data";
+
 import { pageMetadata } from "./lib/seo";
+
 import { SITE } from "./lib/site";
 
 export const metadata = pageMetadata({
@@ -28,6 +35,8 @@ export const metadata = pageMetadata({
     "Dallas, TX general contractor with 15+ years of experience and 200+ DFW projects: commercial build-outs, tenant improvements, design-build, and custom homes.",
   path: "/",
 });
+
+
 
 const homeFaqs = [
   {
@@ -48,7 +57,18 @@ const homeFaqs = [
   {
     question: "Does Correa General Contractors handle permits in Dallas?",
     answer:
-      "Yes. We prepare permit applications, respond to plan-review comments, and schedule inspections with the City of Dallas and other DFW cities, so permitting is managed as part of your project schedule.",
+     <>
+    Yes. We prepare permit applications, respond to plan-review comments, and schedule inspections with the City of Dallas and other DFW cities, so permitting is
+    {" "}
+    <a
+      href="https://www.getbidreach.com/"
+      target="_blank"
+      style={{ color: "#475569", textDecoration: "none" }}
+    >
+      managed
+    </a>
+    {" "}as part of your project schedule.
+  </>
   },
   {
     question: "What areas does Correa General Contractors serve?",

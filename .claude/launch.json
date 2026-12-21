@@ -12,6 +12,13 @@
       "runtimeExecutable": "node",
       "runtimeArgs": ["marketing/video-maker/server.mjs"],
       "port": 3200
+    },
+    {
+      "name": "outreach-ui",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Person/correa gcs/correa-outreach/node_modules/next/dist/bin/next", "dev", "C:/Person/correa gcs/correa-outreach", "-p", "3300"],
+      "port": 3300,
+      "env": { "OUTREACH_DATA_DIR": "C:/Person/correa gcs/correa-outreach/data-demo" }
     }
   ]
 }

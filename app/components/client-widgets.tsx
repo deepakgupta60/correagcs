@@ -29,6 +29,7 @@ export function FeaturedProjectsScroller({ projects }: { projects: Project[] }) 
           </button>
         </div>
       </div>
+
       <div ref={scrollerRef} className="flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {projects.map((project) => (
           <article key={project.title} className="group gsap-zoom-card reveal-up min-w-[88%] snap-start overflow-hidden rounded-2xl border border-[#dbe3ee] bg-white shadow-[0_12px_26px_rgba(10,30,40,0.09)] sm:min-w-[65%] lg:min-w-[32%]">
@@ -45,6 +46,7 @@ export function FeaturedProjectsScroller({ projects }: { projects: Project[] }) 
           </article>
         ))}
       </div>
+
     </>
   );
 }
@@ -68,7 +70,7 @@ export function HeroVideo({ src, poster }: { src: string; poster: string }) {
 
   return (
     <>
-      <Image src={poster} alt="" fill priority sizes="100vw" className="object-cover" aria-hidden="true" />
+      <Image src={poster} alt=" " fill priority sizes="100vw" className="object-cover" aria-hidden="true" />
       {enabled ? (
         <video autoPlay loop muted playsInline preload="none" poster={poster} className="absolute inset-0 h-full w-full object-cover" aria-hidden="true">
           <source src={src} type="video/mp4" />
