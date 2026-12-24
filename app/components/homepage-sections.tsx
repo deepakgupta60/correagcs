@@ -347,7 +347,7 @@ export function CtaSection() {
 export function BlogSection({ posts }: { posts: BlogPost[] }) {
   return (
     <SectionContainer id="blog">
-      <div className="mb-10 flex items-end justify-between gap-4">
+      <div className="mb-10 flex flex-col items-start gap-4 md:flex-row md:items-end md:justify-between">
         <h2 className="reveal-up text-3xl text-[#1F2A30] md:text-5xl">Construction Guides for Dallas Owners</h2>
         <Link href="/blog" className="reveal-up shrink-0 text-sm font-semibold text-[#1F2A30] hover:text-[#C2A57A]">
           View all articles →

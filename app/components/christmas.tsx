@@ -3,8 +3,8 @@
 import { useEffect, useRef, useSyncExternalStore } from "react";
 
 /**
- * Seasonal Christmas decorations: falling snow, header string lights, and the
- * hero crane placing a star on a brick tree.
+ * Seasonal Christmas decorations: falling snow, header string lights, the
+ * dressed-up header logo, and the hero crane placing a star on a brick tree.
  *
  * Everything switches itself on and off by date, so nothing needs removing in
  * January. To turn it off by hand, set CHRISTMAS_ENABLED to false.
@@ -232,6 +232,51 @@ export function HeaderLights() {
         </svg>
       ))}
     </div>
+  );
+}
+
+/* ---------- Header logo: Santa hat, lit windows, star on the A ---------- */
+
+const WINDOWS = [
+  [76, 88],
+  [87, 88],
+  [76, 106],
+  [87, 106],
+  [76, 124],
+  [87, 124],
+  [114, 114],
+  [125, 114],
+  [114, 131],
+  [125, 131],
+];
+
+/** Drawn over /black.png in the logo's own 1000 x 170 pixel space. */
+export function LogoChristmas() {
+  if (!useSeason()) return null;
+
+  return (
+    <svg viewBox="0 0 1000 170" aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full overflow-visible">
+      {WINDOWS.map(([x, y], i) => (
+        <rect key={`${x}-${y}`} x={x} y={y} width="7" height="10" fill="#ffd76a" className="xmas-bulb" style={{ animationDelay: `${((i * 3) % 5) * 0.45}s` }} />
+      ))}
+
+      <path d="M944 66 963 101H925z" fill="#2f7a4f" />
+      <path
+        d="M944-14l8.5 18 19.7 2.5-14.500 13.600 3.700 19.500-17.400-9.600-17.400 9.600 3.700-19.500-14.500-13.600 19.700-2.500z"
+        fill="#f2b632"
+        className="xmas-bulb"
+      />
+
+      <g transform="translate(47 26) rotate(-30)">
+        <g className="xmas-hat">
+          <g className="xmas-hat-tip">
+            <path d="M46-4C42-48 14-76-22-74-46-72-62-54-68-30-54-42-44-42-40-30-38-20-42-10-46-4z" fill="#d0342c" />
+            <circle cx="-68" cy="-24" r="15" fill="#fff" stroke="#c3d3e2" strokeWidth="4" />
+          </g>
+          <rect x="-56" y="-14" width="112" height="28" rx="14" fill="#fff" stroke="#c3d3e2" strokeWidth="4" />
+        </g>
+      </g>
+    </svg>
   );
 }
 

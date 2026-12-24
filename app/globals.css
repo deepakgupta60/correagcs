@@ -46,6 +46,20 @@ html {
   .xmas-hoist {
     animation: xmas-hoist 3.2s cubic-bezier(0.3, 0, 0.2, 1) 0.6s backwards;
   }
+
+  .xmas-hat {
+    animation: xmas-hat 0.9s cubic-bezier(0.3, 1.5, 0.5, 1) 0.4s backwards;
+  }
+
+  .xmas-hat-tip {
+    transform-box: fill-box;
+    transform-origin: 100% 100%;
+    animation: xmas-sway 3.4s ease-in-out infinite;
+  }
+
+  .group\/logo:hover .xmas-hat {
+    animation: xmas-hop 0.6s ease-in-out;
+  }
 }
 
 @keyframes xmas-twinkle {
@@ -57,5 +71,24 @@ html {
 @keyframes xmas-hoist {
   from {
     transform: translateY(-84px);
+  }
+}
+
+@keyframes xmas-hat {
+  from {
+    opacity: 0;
+    transform: translateY(-70px) rotate(-14deg);
+  }
+}
+
+@keyframes xmas-hop {
+  40% {
+    transform: translateY(-26px) rotate(6deg);
+  }
+}
+
+@keyframes xmas-sway {
+  50% {
+    transform: rotate(7deg);
   }
 }

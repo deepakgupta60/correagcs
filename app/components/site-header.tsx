@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { navLinks, servicesQuickLinks } from "../lib/nav";
 import { SITE } from "../lib/site";
-import { HeaderLights } from "./christmas";
+import { HeaderLights, LogoChristmas } from "./christmas";
 
 
 const ctaClass =
@@ -48,8 +48,9 @@ export function SiteHeader() {
           }`}
         >
           <HeaderLights />
-          <Link href="/" className="flex items-center gap-2" aria-label={`${SITE.name} – home`}>
+          <Link href="/" className="group/logo relative flex items-center" aria-label={`${SITE.name} – home`}>
             <Image src="/black.png" alt={SITE.name} width={205} height={35} priority className="h-auto w-[148px] object-contain sm:w-[205px]" />
+            <LogoChristmas />
           </Link>
 
           <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
