@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { navLinks, servicesQuickLinks } from "../lib/nav";
 import { SITE } from "../lib/site";
+import { HeaderLights } from "./christmas";
 
 
 const ctaClass =
@@ -42,10 +43,11 @@ export function SiteHeader() {
     <>
       <header className="fixed left-0 top-0 z-50 w-full px-3 pt-3 md:px-6">
         <div
-          className={`flex w-full items-center justify-between rounded-2xl border px-4 py-3 shadow-[0_16px_40px_rgba(10,20,25,0.12)] transition-all duration-300 md:px-7 ${
+          className={`relative flex w-full items-center justify-between rounded-2xl border px-4 py-3 shadow-[0_16px_40px_rgba(10,20,25,0.12)] transition-all duration-300 md:px-7 ${
             scrolled ? "border-[#dbe3ee] bg-white/95 backdrop-blur-xl" : "border-white/70 bg-white/90 backdrop-blur-lg"
           }`}
         >
+          <HeaderLights />
           <Link href="/" className="flex items-center gap-2" aria-label={`${SITE.name} – home`}>
             <Image src="/black.png" alt={SITE.name} width={205} height={35} priority className="h-auto w-[148px] object-contain sm:w-[205px]" />
           </Link>

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SITE } from "../lib/site";
 import { AiSummaryLinks } from "./ai-summary";
+import { HeroChristmas } from "./christmas";
 import { FeaturedProjectsScroller, HeroVideo } from "./client-widgets";
 import { locationPages } from "./location-data";
 import { servicesQuickLinks } from "../lib/nav";
@@ -48,6 +49,7 @@ export function HeroSection() {
     <section id="home" className="relative flex min-h-[90vh] items-center overflow-hidden bg-[#11181d]">
       <HeroVideo src="/projects-hero.mp4" poster="/projects/westhouse/4.jpeg" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#11181d]/90 via-[#1f2a30]/75 to-[#1f2a30]/50" />
+      <HeroChristmas />
       <div className="relative z-10 w-full px-6 pt-32 md:px-10 md:pt-28 lg:px-14">
         <div className="max-w-3xl space-y-6">
           <p className="inline-flex rounded-full border border-white/35 bg-white/10 px-4 py-1 text-xs font-semibold tracking-[0.2em] text-white/95">

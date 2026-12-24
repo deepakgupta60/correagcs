@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Montserrat } from "next/font/google";
 import { GoogleTagManager } from "@next/third-parties/google";
+import { Snowfall } from "./components/christmas";
 import { CookieBanner } from "./components/cookie-banner";
 import { FloatingActions } from "./components/floating-actions";
 import { GsapAnimations } from "./components/gsap-animations";
@@ -114,6 +115,7 @@ export default function RootLayout({
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <GsapAnimations />
         {children}
+        <Snowfall />
         <CookieBanner />
         <FloatingActions />
       </body>

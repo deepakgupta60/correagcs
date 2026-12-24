@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { SnowToggle } from "./christmas";
 
 export function FloatingActions() {
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -18,6 +19,7 @@ export function FloatingActions() {
 
   return (
     <div className="fixed bottom-6 right-5 z-[70] flex flex-col gap-4 md:bottom-8 md:right-8">
+      <SnowToggle />
       <a
         href="tel:+14698540207"
         aria-label="Call now"

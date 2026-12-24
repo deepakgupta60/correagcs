@@ -36,3 +36,26 @@ h6 {
 html {
   scroll-behavior: smooth;
 }
+
+/* Christmas decorations (app/components/christmas.tsx) */
+@media (prefers-reduced-motion: no-preference) {
+  .xmas-bulb {
+    animation: xmas-twinkle 2.1s ease-in-out infinite;
+  }
+
+  .xmas-hoist {
+    animation: xmas-hoist 3.2s cubic-bezier(0.3, 0, 0.2, 1) 0.6s backwards;
+  }
+}
+
+@keyframes xmas-twinkle {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes xmas-hoist {
+  from {
+    transform: translateY(-84px);
+  }
+}
