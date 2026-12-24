@@ -21,7 +21,7 @@ function inSeason() {
 const noSubscribe = () => () => {};
 
 /** False during SSR, so crawlers and the static HTML never see decorations. */
-function useSeason() {
+export function useSeason() {
   return useSyncExternalStore(noSubscribe, inSeason, () => false);
 }
 

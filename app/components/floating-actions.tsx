@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SnowToggle } from "./christmas";
+import { MusicToggle } from "./christmas-music";
 
 export function FloatingActions() {
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -18,7 +19,8 @@ export function FloatingActions() {
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
   return (
-    <div className="fixed bottom-6 right-5 z-[70] flex flex-col gap-4 md:bottom-8 md:right-8">
+    <div className="fixed bottom-6 right-5 z-[70] flex flex-col gap-3 md:bottom-8 md:right-8">
+      <MusicToggle />
       <SnowToggle />
       <a
         href="tel:+14698540207"
